@@ -3,10 +3,6 @@ languageCode: "en-us"
 title: "Jon Deaton's personal website"
 theme: "hugo-xmin"
 googleAnalytics: "G-EMPZPZKWZC"
-disqusShortname: ""
-ignoreFiles: ["\\.Rmd$", "\\.Rmarkdown$", "_cache$"]
-footnotereturnlinkcontents: "↩"
-
 
 menu:
   main:
@@ -15,10 +11,10 @@ menu:
       weight: 1
     - name: Blog
       url: "post/"
-      weight: 3
+      weight: 2
     - name: CV
       url: "/jondeaton_cv.pdf"
-      weight: 4
+      weight: 3
 
 params:
   description: "Jon Deaton's personal website."
@@ -29,15 +25,3 @@ markup:
   goldmark:
     renderer:
       unsafe: true
-    extensions:
-      passthrough:
-        enable: true
-        delimiters:
-          block:
-          - - \[
-            - \]
-          - - $$
-            - $$
-          inline:
-          - - \(
-            - \)

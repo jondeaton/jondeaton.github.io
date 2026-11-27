@@ -1,8 +1,6 @@
 ---
-permalink: /gymnastics/
 title: Artistic Gymnastics
 description: About my career as a competitive gymnast.
-layout: page
 ---
 
 ## USA Junior National Team Member

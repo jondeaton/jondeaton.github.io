@@ -1,6 +1,5 @@
 ---
 title: "*Premeditatio malorum* and anxiety"
-<!-- author: Jon Deaton -->
 date: '2026-01-13'
 ---
 

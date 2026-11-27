@@ -3,10 +3,8 @@ title: Home
 layout: home
 ---
 
-<!-- Ensures that our custom CSS loads after theirs. -->
-<head> <link rel="stylesheet" href="/css/custom.css" /> </head>
+<link rel="stylesheet" href="/css/custom.css" />
 
-<!-- ### _Researcher at EvolutionaryScale_ -->
 ### Jon Deaton
 
 <img 
@@ -18,23 +16,14 @@ layout: home
 I'm a research scientist at [Google DeepMind](https://deepmind.google/) working
 on Gemini.
 
-<!-- Previously I was a researcher at -->
-<!-- [EvolutionaryScale](https://www.evolutionaryscale.ai/) where I worked on -->
-<!-- building foundation models for biology. -->
-
-<!-- I have broad research interests in both theoretical and applied machine learning.  -->
 My research interests include ultra-long context language models, adaptive
 inference compute, and applying large-scale AI systems to scientific domains
-such as biology. I believe break-through intelligent systems require excellence
-in both research and technical infrastructure.
+such as biology. 
 
 Previously, as a researcher at
 [EvolutionaryScale](https://www.evolutionaryscale.ai/) and [Google
 X](https://x.company) I worked on building foundation models for biology. I have
 a background in Computer Science and Bioengineering from Stanford.
-
-<!-- I was previously a research scientist at [Google X](https://x.company) and have a -->
-<!-- background in Computer Science and Bioengineering from Stanford. -->
 
 I was a [gymnast](https://jondeaton.github.io/gymnastics/) for 15 years,
 competing for Stanford Mens Gymnastics and represented the Unites States on the
@@ -42,7 +31,7 @@ Junior National Team in international competitions.
 
 I live in San Mateo, California.
 
-[Anonymous Feedback](https://forms.gle/4e95d1fS2eQPGCmx9)
+<!-- [Anonymous Feedback](https://forms.gle/4e95d1fS2eQPGCmx9) -->
 
 <footer>
   <p>
@@ -53,6 +42,4 @@ I live in San Mateo, California.
     | <a href="https://www.instagram.com/deat5/" target="_blank">Instagram</a>
     | <a href="https://www.youtube.com/@jony7779" target="_blank">Youtube</a>
   </p>
-
-  <!-- contact: `jon paul deaton at gmail dot com` -->
 </footer>

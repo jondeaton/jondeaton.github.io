@@ -1,6 +1,5 @@
 ---
 title: "Distributed Computing with Custom Beowulf Cluster"
-<!-- author: Jon Deaton -->
 date: '2017-12-04'
 ---
 

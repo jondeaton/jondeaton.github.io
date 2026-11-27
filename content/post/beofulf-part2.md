@@ -1,6 +1,5 @@
 ---
 title: "Building a Beowulf Cluster from old MacBooks: Part 2"
-<!-- author: Jon Deaton -->
 date: '2017-10-08'
 ---
 

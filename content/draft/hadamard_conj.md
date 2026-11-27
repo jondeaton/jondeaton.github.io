@@ -1,7 +1,5 @@
-
 ---
 title: Hadamard Conjugation
-<!-- author: Jon Deaton -->
 date: '2024-07-27'
 ---
 
